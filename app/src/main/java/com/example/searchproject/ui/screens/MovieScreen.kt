@@ -1,0 +1,27 @@
+package com.example.searchproject.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.TextField
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import com.example.searchproject.ui.MovieViewModel
+
+@Composable
+fun MovieScreen(
+    viewModel: MovieViewModel
+) {
+
+    Column(
+        modifier = Modifier.fillMaxSize()
+            .background(MaterialTheme.colorScheme.surface)
+    ) {
+
+
+        TextField()
+
+    }
+
+}
